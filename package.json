@@ -1,10 +1,13 @@
 {
   "name": "zaki-dev",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Required protected WhatsApp newsletter integration for ISAGI TENGEN",
   "type": "module",
   "main": "./index.js",
-  "exports": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./updater": "./updater.js"
+  },
   "engines": {
     "node": ">=20"
   },
